@@ -1,3 +1,24 @@
+# 🎮 Tic Tac Toe – React + Node + Gemini + ChatGPT
+
+A fun and modern **Tic Tac Toe** web app built with:
+- ⚛️ **React + Vite** for the frontend  
+- 🌈 **Tailwind CSS** for styling  
+- 🧠 **Node.js + Express + SQLite** for leaderboard & server logic  
+- 🤖 **Gemini / ChatGPT** With the help of Gemini and ChatGPT for Development
+
+---
+
+## 🚀 Features
+✅ Play classic Tic Tac Toe  
+✅ Track wins/losses using a SQLite leaderboard  
+✅ Restart game anytime  
+✅ Simple REST API backend (Express + SQLite)  
+
+
+---
+
+## 🗂️ Project Structure
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
